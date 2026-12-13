@@ -1,0 +1,7 @@
+def print_digits(n):
+    for digit str(abs(n)):
+        print(digit)
+
+print_digits(321)
+
+
